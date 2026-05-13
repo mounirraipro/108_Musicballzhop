@@ -1,0 +1,478 @@
+{
+  "name": "Music Ballz Hop",
+  "domain": "musicballzhop.com",
+  "slug": "musicballzhop",
+  "genre": "Arcade",
+  "iframeUrl": "/game/index.html",
+  "seo": {
+    "title": "Music Ballz Hop Online - Play Free in Your Browser",
+    "description": "Play Music Ballz Hop online for free. Enjoy an instant no-download browser game with simple controls, clear goals, and smooth HTML5 play on desktop or mobile.",
+    "keywords": [
+      "Music Ballz Hop",
+      "Music Ballz Hop online",
+      "Music Ballz Hop free",
+      "music ball game",
+      "rhythm arcade browser game",
+      "HTML5 game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Music Ballz Hop online for free",
+    "heroSubtitle": "Music Ballz Hop is a browser game built for fast, focused play. Open it instantly, learn the controls quickly, and enjoy a clean game session without downloads or account setup.",
+    "lede": "Play Music Ballz Hop free online and guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up. The game runs through a local play page and is designed for modern desktop, tablet, and mobile browsers.",
+    "stats": [
+      {
+        "value": "Rhythm Hopping",
+        "label": "Core Mechanic"
+      },
+      {
+        "value": "Timing",
+        "label": "Main Skill"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free to Play"
+      }
+    ],
+    "about": {
+      "kicker": "What is Music Ballz Hop?",
+      "headline": "A focused arcade game for relaxed browser play.",
+      "paragraph1": "Music Ballz Hop gives you a clear objective from the first round: guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up. It is easy to understand, but better results come from patience, timing, and reading the next move before you make it.",
+      "paragraph2": "There is no software installer, no account wall, and no complicated setup. Start from the Play page, let the iframe finish loading, and use short sessions whenever you want a quick mental break."
+    },
+    "howToPlay": {
+      "headline": "Learn Music Ballz Hop in a few minutes.",
+      "subheading": "Read the first screen, make deliberate moves, and improve one habit each run."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Play Page",
+        "desc": "Start the game from the Play page and wait for the browser frame to finish loading."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Goal",
+        "desc": "Take a moment to understand what the level or run is asking before you make the first move."
+      },
+      {
+        "icon": "refresh",
+        "title": "Use Clean Inputs",
+        "desc": "Small, deliberate actions work better than rushed corrections, especially on mobile screens."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Plan the Next Move",
+        "desc": "Look beyond the current action so you are ready for the next obstacle or opportunity."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Replay With Purpose",
+        "desc": "After a miss, identify the cause and adjust one decision on the next attempt."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#0f766e",
+        "bg": "#ccfbf1",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Timing",
+        "icon": "target",
+        "color": "#2563eb",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Strategy",
+        "icon": "zap",
+        "color": "#b45309",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Challenge",
+        "icon": "trophy",
+        "color": "#7c3aed",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Mastery",
+        "icon": "crown",
+        "color": "#be123c",
+        "bg": "#ffe4e6",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Open the page and play inside your browser without installing an app."
+      },
+      {
+        "icon": "target",
+        "title": "Clear Objective",
+        "desc": "Each run gives you a readable goal, so new players can understand what to do quickly."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and Mobile",
+        "desc": "The game is playable with mouse or touch controls on modern devices."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Skill-Based Progress",
+        "desc": "Better scores come from observation, timing, and smarter decisions rather than luck alone."
+      },
+      {
+        "icon": "shield",
+        "title": "Family-Friendly Page",
+        "desc": "The site copy avoids unsafe claims, social pressure, and misleading download prompts."
+      },
+      {
+        "icon": "refresh",
+        "title": "Short Sessions",
+        "desc": "Rounds are easy to restart, making the game useful for quick breaks or longer practice."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Music Ballz Hop?",
+        "a": "Music Ballz Hop is a free online arcade game where you guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up."
+      },
+      {
+        "q": "Is Music Ballz Hop free to play?",
+        "a": "Yes. You can play Music Ballz Hop from this site without paying, downloading software, or creating an account."
+      },
+      {
+        "q": "Does Music Ballz Hop work on mobile?",
+        "a": "Yes. The embedded HTML5 game is designed for modern mobile and desktop browsers."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. The game loads directly through the Play page in your browser."
+      },
+      {
+        "q": "How do I get better at Music Ballz Hop?",
+        "a": "Focus on timing, avoid rushed inputs, and use each failed attempt to improve your next decision."
+      },
+      {
+        "q": "Is the page suitable for families?",
+        "a": "The site is written for general audiences and does not require chat, user uploads, or account creation."
+      }
+    ],
+    "cta": {
+      "headline": "Start a quick arcade runs session now.",
+      "subtext": "Open the Play page, wait for the game frame to load, and begin when you are ready."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open Music Ballz Hop",
+        "desc": "Visit the Play page and let the game load inside the local browser frame."
+      },
+      {
+        "title": "Learn the Controls",
+        "desc": "Use the mouse, touch, or swipe controls to steer the ball from tile to tile. Keep your movement steady and follow the beat."
+      },
+      {
+        "title": "Improve Each Run",
+        "desc": "Watch for patterns, keep your inputs steady, and use this tip: Look one tile ahead instead of staring at the ball. Your steering becomes smoother when you read the path early."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Is Music Ballz Hop really free?",
+        "a": "Yes. Music Ballz Hop can be played free in your browser with no required download or account."
+      },
+      {
+        "q": "What devices can I use?",
+        "a": "Use a modern desktop, tablet, or mobile browser. Performance depends on the device and internet connection."
+      },
+      {
+        "q": "How does the game work?",
+        "a": "Use the mouse, touch, or swipe controls to steer the ball from tile to tile. Keep your movement steady and follow the beat. The main goal is to guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up."
+      },
+      {
+        "q": "Can I play offline?",
+        "a": "No. The embedded game needs an internet connection to load and run correctly."
+      },
+      {
+        "q": "Is my progress saved?",
+        "a": "Any saving depends on the embedded game provider and your browser settings. This site does not require a login."
+      },
+      {
+        "q": "Why is the game shown inside a frame?",
+        "a": "The local game page keeps the site route simple while loading the licensed external HTML5 game in a full-window iframe."
+      },
+      {
+        "q": "Is Music Ballz Hop safe for children?",
+        "a": "The site content is family-friendly, but parents should still supervise online play and any third-party ads or links shown by embedded providers."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No account is required on this site. Open the Play page and begin once the game loads."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Music Ballz Hop is a free browser game where you guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up. The rules are simple enough to learn quickly, while the best runs reward attention and steady control.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Go to the Play page and wait for the iframe to load fully before interacting."
+      },
+      {
+        "title": "Understand the Goal",
+        "desc": "Your main task is to move left and right with smooth timing so the ball lands on each tile instead of falling off the path."
+      },
+      {
+        "title": "Make Your First Move",
+        "desc": "Use the mouse, touch, or swipe controls to steer the ball from tile to tile. Keep your movement steady and follow the beat."
+      }
+    ],
+    "mechanic": {
+      "title": "Rhythm Hopping",
+      "desc": "Music Ballz Hop is built around rhythm hopping. Strong players slow down, read the screen, and choose the move that creates the next opportunity."
+    },
+    "difficultyProgression": "Early attempts are mostly about learning the controls. As you improve, the challenge shifts toward planning, timing, and avoiding careless decisions.",
+    "tips": [
+      {
+        "title": "Pause before acting",
+        "desc": "A short look at the whole screen prevents many easy mistakes."
+      },
+      {
+        "title": "Watch the next step",
+        "desc": "Do not focus only on the current move. Prepare for what comes immediately after it."
+      },
+      {
+        "title": "Use smooth inputs",
+        "desc": "Clean mouse or touch movement gives you better control than quick, nervous corrections."
+      },
+      {
+        "title": "Restart with a reason",
+        "desc": "When a run fails, identify one decision to change instead of repeating the same pattern."
+      },
+      {
+        "title": "Keep sessions short",
+        "desc": "A few focused rounds are often more useful than playing while tired or distracted."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides and Strategy",
+    "subheading": "Helpful articles for playing Music Ballz Hop with more control and confidence.",
+    "introParagraph": "Read practical Music Ballz Hop guides focused on controls, strategy, family-friendly play, and browser performance.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Music Ballz Hop",
+        "excerpt": "A clear beginner guide to opening Music Ballz Hop, learning the controls, and enjoying your first few rounds.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Music Ballz Hop?",
+            "paragraphs": [
+              "Music Ballz Hop is a free browser game where you guide a bouncing ball across music tiles, follow the rhythm, and stay balanced as the track speeds up.",
+              "It works well for short sessions because the goal is easy to understand and each attempt teaches you something practical."
+            ]
+          },
+          {
+            "heading": "How to Start",
+            "paragraphs": [
+              "Open the Play page and wait for the embedded game to finish loading.",
+              "If you are on mobile, rotate or resize your screen only if the game frame feels cramped."
+            ]
+          },
+          {
+            "heading": "Your First Round",
+            "paragraphs": [
+              "Use the mouse, touch, or swipe controls to steer the ball from tile to tile. Keep your movement steady and follow the beat.",
+              "Do not worry about a perfect score at first. Learn how the game responds and build consistency from there."
+            ]
+          },
+          {
+            "heading": "Next Step",
+            "paragraphs": [
+              "Once the controls feel natural, focus on timing and try to make each run cleaner than the last."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Music Ballz Hop Tips That Actually Help",
+        "excerpt": "Simple habits that improve control, reduce mistakes, and make each run feel more deliberate.",
+        "category": "Strategy",
+        "readTime": "7 min read",
+        "date": "2026-01-05",
+        "icon": "lightbulb",
+        "sections": [
+          {
+            "heading": "Start Slower Than You Think",
+            "paragraphs": [
+              "Most early mistakes come from rushing before you have read the screen.",
+              "A calm first move often sets up a better second move."
+            ]
+          },
+          {
+            "heading": "Read Patterns Early",
+            "paragraphs": [
+              "Look one tile ahead instead of staring at the ball. Your steering becomes smoother when you read the path early.",
+              "The more you notice repeated patterns, the less you need to react at the last second."
+            ]
+          },
+          {
+            "heading": "Use the Whole Screen",
+            "paragraphs": [
+              "Do not lock your eyes onto one object. Scan the full play area so you can see obstacles and openings sooner.",
+              "This is especially helpful on mobile, where small details can be easy to miss."
+            ]
+          },
+          {
+            "heading": "Keep Practice Useful",
+            "paragraphs": [
+              "Short practice sessions keep your decisions sharp.",
+              "When you feel yourself guessing, take a break and return with a clearer read of the game."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "browser-play-benefits",
+        "title": "Why Music Ballz Hop Works Well as a Browser Game",
+        "excerpt": "A look at why instant HTML5 play is useful for quick, low-friction game sessions.",
+        "category": "Browser Play",
+        "readTime": "6 min read",
+        "date": "2026-01-10",
+        "icon": "monitor",
+        "sections": [
+          {
+            "heading": "No Setup Barrier",
+            "paragraphs": [
+              "A browser game removes the usual install step, which makes it easier to start a quick session.",
+              "That matters for casual play because the best moment to play is often a small break, not a long setup window."
+            ]
+          },
+          {
+            "heading": "Cross-Device Access",
+            "paragraphs": [
+              "Music Ballz Hop can be played on modern desktop and mobile browsers.",
+              "The exact feel may vary by screen size, but the core loop remains simple and accessible."
+            ]
+          },
+          {
+            "heading": "Focused Sessions",
+            "paragraphs": [
+              "The quick arcade runs format makes it easy to play for a few minutes and stop when you need to.",
+              "That keeps the experience light, which is one reason browser games remain popular."
+            ]
+          },
+          {
+            "heading": "Responsible Play",
+            "paragraphs": [
+              "Take breaks, keep volume comfortable, and avoid playing when you need to focus elsewhere.",
+              "Games are best when they fit around your day rather than taking it over."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-improve",
+        "title": "How to Improve at Music Ballz Hop",
+        "excerpt": "A practical improvement plan based on observation, clean inputs, and better decision-making.",
+        "category": "Improvement",
+        "readTime": "8 min read",
+        "date": "2026-01-15",
+        "icon": "chart",
+        "sections": [
+          {
+            "heading": "Improve One Habit at a Time",
+            "paragraphs": [
+              "Start with timing. It is the skill that affects almost every run.",
+              "Trying to fix everything at once usually leads to more mistakes, not fewer."
+            ]
+          },
+          {
+            "heading": "Review the Miss",
+            "paragraphs": [
+              "After a failed attempt, ask what caused it: late input, poor planning, or missing an obvious opening.",
+              "That small review turns each restart into useful practice."
+            ]
+          },
+          {
+            "heading": "Build a Repeatable Approach",
+            "paragraphs": [
+              "Good players do not rely only on reflexes. They build a simple routine for reading the screen before acting.",
+              "Look one tile ahead instead of staring at the ball. Your steering becomes smoother when you read the path early."
+            ]
+          },
+          {
+            "heading": "Stay Consistent",
+            "paragraphs": [
+              "Consistency matters more than speed for most players.",
+              "Once your decisions become cleaner, speed and higher scores usually follow naturally."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parents-guide",
+        "title": "Music Ballz Hop Parent Guide",
+        "excerpt": "What parents should know about browser play, supervision, and healthy session habits.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "shield",
+        "sections": [
+          {
+            "heading": "What the Game Is",
+            "paragraphs": [
+              "Music Ballz Hop is a arcade, music, reflex game that can be played directly in a browser.",
+              "It does not require an account on this site, which keeps the entry process simple."
+            ]
+          },
+          {
+            "heading": "Supervision Still Matters",
+            "paragraphs": [
+              "The site copy is family-friendly, but embedded game providers may show their own loading screens, ads, or links.",
+              "For younger players, it is sensible to play nearby and set clear session limits."
+            ]
+          },
+          {
+            "heading": "Healthy Play Habits",
+            "paragraphs": [
+              "Short sessions are best for casual browser games.",
+              "Encourage breaks, comfortable volume, and stopping when the game feels frustrating rather than fun."
+            ]
+          },
+          {
+            "heading": "Privacy Note",
+            "paragraphs": [
+              "This site does not ask children to create accounts to play.",
+              "Browser storage, ads, and third-party game behavior may depend on the embedded provider and user settings."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "embedUrl": "https://html5.gamemonetize.co/ueathzadw6zabp34b7cg2p1zyvcqxsns/",
+  "embedSource": "GameMonetize - Hop Ballz 3D"
+}
